@@ -76,7 +76,9 @@ const agent = graph.compile({ checkpointer: new MemorySaver() });
 async function main() {
   const response = await agent.invoke(
     {
-      messages: [{ role: "user", content: "Hi" }],
+      messages: [
+        { role: "user", content: "Just bought a laptop for 40000 inr" },
+      ],
     },
     { configurable: { thread_id: "1" } },
   );
